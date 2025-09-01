@@ -1,0 +1,24 @@
+.banner {
+    background: url("https://lh3.googleusercontent.com/pw/AP1GczPvMyVFr7LHOHRlRLguwcQGibpABmjZr9C8rVmU4pUAbAZWj9hW_douzni7Oz-AgcSphPEAyfkg5QLdvn0fMWirvVHhu0qHYzB4kO24BUAVTz_wGWUkoSVEVhMkbXHH59LBIBueHh-Ya48jpQq2sB_U=w1439-h953-s-no-gm?authuser=0") 
+    no-repeat center center;
+    background-size: cover;
+    padding-top: 20%;
+    padding-bottom: 20%;
+    color: wheat;
+}
+
+.lingkaran{
+    display: inline-block;
+    border-radius: 50px ;
+    width: 150px;
+    margin: auto;
+    height: 150px;
+    color: aqua;
+    background-color: aliceblue;
+}
+
+.lingkaran i {
+    position: relative;
+    top: 30px;
+
+}
